@@ -1,4 +1,21 @@
+# Mozy Construction — all search engines and AI search crawlers are welcome.
 User-agent: *
 Allow: /
 
-Sitemap: https://www.mozyconstructions.com/sitemap.xml
+# OpenAI search (ChatGPT search results)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://mozyconstructions.com/sitemap.xml
